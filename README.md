@@ -1,1 +1,0 @@
-# balikservis-web
