@@ -1,19 +1,20 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sk">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Balik Servis Prešov: klimatizácie, chladenie a gastro zariadenia</title>
-  <meta name="description" content="Jozef Balik – montáž a servis klimatizácií, opravy chladničiek a mrazničiek, inštalácia a servis chladiarenských a gastro zariadení. Prešov, Ľubotice a okolie. Tel.: 0904 668 103.">
+  <title>Balik Servis – chladenie, klimatizácie a gastrotechnológie | Prešov</title>
+  <meta name="description" content="Jozef Balik – montáž a servis klimatizácií, opravy chladničiek a mrazničiek, inštalácia a opravy chladiarenských a gastro zariadení. Prešov, Ľubotice a okolie. Tel.: 0904 668 103.">
   <link rel="canonical" href="https://balikservis.eu/">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#f7f6f2">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="sk_SK">
   <meta property="og:url" content="https://balikservis.eu/">
-  <meta property="og:title" content="Balik Servis Prešov: klimatizácie, chladenie a gastro zariadenia">
+  <meta property="og:title" content="Balik Servis – chladenie, klimatizácie a gastrotechnológie">
   <meta property="og:description" content="Montáž a servis klimatizácií, opravy chladničiek a mrazničiek, servis chladiarenských a gastro zariadení v Prešove a okolí.">
+  <meta property="og:image" content="https://balikservis.eu/assets/hero.jpg">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -34,495 +35,96 @@
   }
   </script>
 </head>
-<body id="top">
-  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
-    <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M9 4l3 3 3-3M9 20l3-3 3 3M2 12h20M4 9l3 3-3 3M20 9l-3 3 3 3M5 5l14 14M19 5 5 19"/></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
-    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
-    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
-    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
-    <symbol id="i-doc" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h6M7 13h10M7 16h6"/></symbol>
-  </svg>
-
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="logo" href="#top" aria-label="Balik Servis – úvod">
-        <span class="logo-mark"><svg class="icon" aria-hidden="true"><use href="#i-snow"/></svg></span>
-        <span class="logo-text">balik<b>servis</b></span>
+<body>
+  <header class="header">
+    <div class="wrap head">
+      <a class="brand" href="index.html" aria-label="Balik Servis – domov">
+        <svg class="mark" viewBox="0 0 54 36" aria-hidden="true"><path d="M4 13c8-8 15-8 23 0s15 8 23 0M4 25c8-8 15-8 23 0s15 8 23 0"/></svg>
+        <span class="brand-text"><strong>Balik Servis</strong><small>Jozef Balik · Prešov</small></span>
       </a>
-      <nav id="nav" class="nav" aria-label="Hlavná navigácia">
-        <a href="#domacnosti">Pre domácnosti</a>
-        <a href="#prevadzky">Pre prevádzky</a>
-        <a href="#o-mne">O mne</a>
-        <a href="#postup">Postup</a>
-        <a href="#kontakt">Kontakt</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="mainnav">Menu ☰</button>
+      <nav id="mainnav" aria-label="Hlavná navigácia">
+        <a href="index.html" aria-current="page">Domov</a>
+        <a href="chladenie.html">Chladenie</a>
+        <a href="klimatizacie.html">Klimatizácie</a>
+        <a href="chladnicky.html">Chladničky</a>
+        <a href="gastro.html">Gastro</a>
+        <a href="kontakt.html">Kontakt</a>
       </nav>
-      <a class="btn green header-cta" href="#dopyt">Dopyt</a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
     </div>
   </header>
 
   <main>
     <section class="hero">
-      <div class="wrap head hero-head">
-        <h1 data-split>Klimatizácie, chladenie a gastro servis v Prešove</h1>
-        <p class="lead reveal">Do bytov a domov montujem klimatizácie a opravujem chladničky a mrazničky. Prevádzkam inštalujem a opravujem chladiarenské a gastro zariadenia.</p>
-      </div>
-
-      <div class="choice" role="region" aria-label="Vyberte, pre koho riešenie hľadáte">
-        <a class="choice-card blue" href="#domacnosti">
-          <svg class="choice-art" viewBox="0 0 900 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <rect width="900" height="560" fill="#e4ebf1"/>
-            <rect y="410" width="900" height="150" fill="#c9b59c"/>
-            <path d="M0 410h900M0 452h900M0 498h900" stroke="#b8a288" stroke-width="2"/>
-            <rect x="300" y="80" width="230" height="250" rx="6" fill="#bfe0f5"/>
-            <circle cx="472" cy="138" r="26" fill="#fff3c4"/>
-            <path d="M300 292q60-50 115-12t115-30v80H300z" fill="#9ccf9a"/>
-            <rect x="300" y="80" width="230" height="250" rx="6" fill="none" stroke="#fff" stroke-width="12"/>
-            <path d="M415 80v250M300 205h230" stroke="#fff" stroke-width="8"/>
-            <rect x="70" y="130" width="150" height="280" rx="10" fill="#f7f9fb" stroke="#c3cbd3" stroke-width="3"/>
-            <path d="M70 240h150" stroke="#c3cbd3" stroke-width="3"/>
-            <path d="M96 168v44M96 268v64" stroke="#9aa5b0" stroke-width="6" stroke-linecap="round"/>
-            <rect x="150" y="150" width="48" height="22" rx="4" fill="#0b6fa8"/>
-            <rect x="590" y="60" width="260" height="80" rx="14" fill="#fff" stroke="#cfd6dd" stroke-width="3"/>
-            <path d="M590 114h260" stroke="#cfd6dd" stroke-width="3"/>
-            <path d="M612 127h216" stroke="#9aa5b0" stroke-width="4" stroke-linecap="round"/>
-            <circle cx="826" cy="88" r="5" fill="#19a5e3"/>
-            <g class="air" fill="none" stroke="#5db9ea" stroke-width="5" stroke-linecap="round">
-              <path d="M630 162c-14 22 14 34 0 56s14 34 0 56"/>
-              <path d="M690 162c-14 22 14 34 0 56s14 34 0 56"/>
-              <path d="M750 162c-14 22 14 34 0 56s14 34 0 56"/>
-              <path d="M810 162c-14 22 14 34 0 56s14 34 0 56"/>
-            </g>
-            <rect x="560" y="300" width="300" height="80" rx="18" fill="#557ea6"/>
-            <rect x="540" y="344" width="340" height="66" rx="18" fill="#6791bb"/>
-            <rect x="576" y="320" width="130" height="48" rx="12" fill="#7ba3ca"/>
-            <rect x="714" y="320" width="130" height="48" rx="12" fill="#7ba3ca"/>
-            <path d="M452 410l8-56h44l8 56z" fill="#c9825a"/>
-            <path d="M482 354c-34-30-30-70-8-92 14 30 20 60 8 92zM482 354c30-22 52-20 60-52-34-2-56 16-60 52zM482 354c-30-14-54-8-66-34 30-8 54 6 66 34z" fill="#3f9461"/>
-          </svg>
-          <div class="choice-body">
-            <p class="badge">Pre domácnosti</p>
-            <h2>Klimatizácie a opravy chladničiek pre váš domov</h2>
-            <p>Montáž, servis a plnenie klimatizácií, opravy chladničiek a mrazničiek.</p>
-            <span class="btn">Riešenia pre domácnosti<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-          </div>
-        </a>
-
-        <a class="choice-card green" href="#prevadzky">
-          <svg class="choice-art" viewBox="0 0 700 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <rect width="700" height="560" fill="#e6e9ed"/>
-            <path d="M0 150h700M0 230h700M0 310h700" stroke="#d8dce1" stroke-width="2"/>
-            <rect y="430" width="700" height="130" fill="#aab2bb"/>
-            <path d="M250 30h240l60 80H190z" fill="#cdd3d9"/>
-            <rect x="190" y="110" width="360" height="16" fill="#b3bbc4"/>
-            <path d="M240 126h60M340 126h60M440 126h60" stroke="#fff6d6" stroke-width="6"/>
-            <rect x="30" y="120" width="150" height="310" rx="8" fill="#2c333b"/>
-            <rect x="30" y="120" width="150" height="34" rx="8" fill="#1e7b34"/>
-            <rect x="44" y="166" width="122" height="240" rx="4" fill="#cfeaf8"/>
-            <path d="M44 226h122M44 286h122M44 346h122" stroke="#8fb6cc" stroke-width="3"/>
-            <g>
-              <path d="M56 192h14v34H56zM98 192h14v34H98zM140 192h14v34h-14zM77 252h14v34H77zM119 252h14v34h-14z" fill="#3fae5a"/>
-              <path d="M77 192h14v34H77zM119 192h14v34h-14zM56 252h14v34H56zM98 312h14v34H98zM140 312h14v34h-14z" fill="#f2b33d"/>
-              <path d="M98 252h14v34H98zM140 252h14v34h-14zM56 312h14v34H56zM77 312h14v34H77zM119 312h14v34h-14z" fill="#e2574c"/>
-              <path d="M56 366h40v40H56zM106 366h48v40h-48z" fill="#7fb7d6"/>
-            </g>
-            <path d="M172 250v70" stroke="#aeb6bf" stroke-width="5" stroke-linecap="round"/>
-            <rect x="210" y="330" width="460" height="100" fill="#d3d8de"/>
-            <rect x="200" y="316" width="480" height="16" rx="3" fill="#f5f7f9"/>
-            <path d="M363 332v98M517 332v98" stroke="#b9c0c8" stroke-width="3"/>
-            <path d="M340 362v36M494 362v36M648 362v36" stroke="#8d97a2" stroke-width="5" stroke-linecap="round"/>
-            <rect x="226" y="346" width="56" height="26" rx="4" fill="#14181d"/>
-            <text x="254" y="364" text-anchor="middle" font-size="15" font-weight="600" fill="#57d37a">+4°</text>
-            <rect x="250" y="272" width="110" height="44" rx="6" fill="#8e98a3"/>
-            <path d="M242 272h126M296 262h18M250 290h-14M360 290h14" stroke="#6f7a86" stroke-width="6" stroke-linecap="round"/>
-            <g class="air" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round">
-              <path d="M275 250c-10-16 10-24 0-40s10-24 0-40"/>
-              <path d="M305 250c-10-16 10-24 0-40s10-24 0-40"/>
-              <path d="M335 250c-10-16 10-24 0-40s10-24 0-40"/>
-            </g>
-            <rect x="500" y="206" width="150" height="110" rx="8" fill="#39414a"/>
-            <rect x="512" y="220" width="92" height="82" rx="4" fill="#161b20"/>
-            <path d="M524 282h68M524 262q8.5-10 17 0t17 0 17 0 17 0" fill="none" stroke="#ff9a3d" stroke-width="4" stroke-linecap="round"/>
-            <circle cx="627" cy="236" r="8" fill="#aeb6bf"/>
-            <circle cx="627" cy="262" r="8" fill="#aeb6bf"/>
-            <circle cx="627" cy="288" r="4" fill="#57d37a"/>
-          </svg>
-          <div class="choice-body">
-            <p class="badge">Pre prevádzky</p>
-            <h2>Chladenie a gastro zariadenia pre prevádzky</h2>
-            <p>Inštalácia a opravy chladiarenských a gastro zariadení pre reštaurácie, bary a obchody.</p>
-            <span class="btn">Riešenia pre prevádzky<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-          </div>
-        </a>
-      </div>
-
-      <div class="wrap links">
-        <div class="links-col blue reveal">
-          <p class="eyebrow">Pre domácnosti</p>
-          <ul>
-            <li><a href="#dopyt" data-device="Klimatizácia" data-need="Montáž / inštalácia">Montáž klimatizácie<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-            <li><a href="#dopyt" data-device="Klimatizácia" data-need="Servis / údržba">Servis a plnenie klimatizácie<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-            <li><a href="#dopyt" data-device="Chladnička / mraznička" data-need="Oprava">Oprava chladničky<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-            <li><a href="#dopyt" data-device="Chladnička / mraznička" data-need="Oprava">Oprava mrazničky<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-          </ul>
+      <div class="hero-copy">
+        <span class="eyebrow">Jozef Balik · Prešov</span>
+        <h1>Chladenie a klimatizácie v Prešove</h1>
+        <div class="rule"></div>
+        <p class="lead">Pre domácnosti aj gastro prevádzky</p>
+        <p class="sub">Montáž a servis klimatizácií, opravy chladničiek a mrazničiek, inštalácia a opravy chladiarenských a gastro zariadení.</p>
+        <div class="actions">
+          <a class="btn" href="kontakt.html">Kontaktovať servis <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="textlink" href="#sluzby">Naše služby <span class="arrow" aria-hidden="true">→</span></a>
         </div>
-        <div class="links-col green reveal">
-          <p class="eyebrow">Pre prevádzky</p>
-          <ul>
-            <li><a href="#dopyt" data-device="Gastro zariadenie" data-need="Montáž / inštalácia">Inštalácia gastro zariadení<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-            <li><a href="#dopyt" data-device="Gastro zariadenie" data-need="Oprava">Opravy gastro zariadení<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-            <li><a href="#dopyt" data-device="Chladiarenské zariadenie" data-need="Montáž / inštalácia">Inštalácia chladiarenských zariadení<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-            <li><a href="#dopyt" data-device="Chladiarenské zariadenie" data-need="Oprava">Opravy chladiarenských zariadení<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-          </ul>
-        </div>
+        <p class="hero-phone">Telefón: <a href="tel:+421904668103">0904 668 103</a></p>
+      </div>
+      <div class="hero-image"><img src="assets/hero.jpg" alt="Nástenná klimatizácia v modernej obývačke" width="1152" height="768"></div>
+    </section>
+
+    <section class="section wrap" id="sluzby">
+      <h2>Naše služby</h2>
+      <div class="rule"></div>
+      <div class="cards">
+        <a class="card" href="chladenie.html">
+          <div class="card-image"><img src="assets/chladenie.jpg" alt="Chladiaci box s výparníkom" width="1152" height="768" loading="lazy"></div>
+          <span class="card-label">Chladenie <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+        <a class="card" href="klimatizacie.html">
+          <div class="card-image"><img src="assets/klimatizacie.jpg" alt="Nástenná klimatizačná jednotka" width="1152" height="768" loading="lazy"></div>
+          <span class="card-label">Klimatizácie <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+        <a class="card" href="chladnicky.html">
+          <div class="card-image"><img src="assets/chladnicky.jpg" alt="Nerezová chladnička" width="1152" height="768" loading="lazy"></div>
+          <span class="card-label">Chladničky <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+        <a class="card" href="gastro.html">
+          <div class="card-image"><img src="assets/gastro.jpg" alt="Profesionálna nerezová kuchyňa" width="1152" height="768" loading="lazy"></div>
+          <span class="card-label">Gastrotechnológie <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
       </div>
     </section>
 
-    <section class="band white" id="o-mne" aria-labelledby="o-mne-h">
-      <div class="wrap green">
-        <div class="head">
-          <div>
-            <p class="eyebrow">Balik Servis</p>
-            <h2 id="o-mne-h" data-split>Jeden technik od diagnostiky po opravu</h2>
-          </div>
-          <p class="lead reveal">Som Jozef Balik a venujem sa servisu chladiacich a gastro zariadení. So zákazkou komunikujete priamo so mnou – od prvého telefonátu až po odovzdanie funkčného zariadenia.</p>
-        </div>
-        <ul class="facts">
-          <li class="reveal"><strong>Všetko u jedného servisu</strong><span>Klimatizácia, chladnička, mraznička aj gastro zariadenie – nemusíte hľadať viac firiem.</span></li>
-          <li class="reveal"><strong>Domácnosti aj prevádzky</strong><span>Pomôžem s domácim spotrebičom rovnako ako s vybavením reštaurácie či obchodu.</span></li>
-          <li class="reveal"><strong>Lokálny servis</strong><span>Sídlim v Ľuboticiach, pôsobím v Prešove a blízkom okolí.</span></li>
-          <li class="reveal"><strong>Dohoda vopred</strong><span>Najprv si povieme, čo zariadeniu chýba a aké sú možnosti – až potom sa pustím do práce.</span></li>
+    <section class="feature">
+      <div class="feature-copy">
+        <h2>Riešenia pre gastro prevádzky</h2>
+        <div class="rule"></div>
+        <p>Inštalácia a opravy gastro a chladiarenských zariadení pre reštaurácie, bary a obchody – aby prevádzka fungovala bez prestojov.</p>
+        <a class="textlink" href="gastro.html">Gastrotechnológie <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+      <div class="feature-media"><img src="assets/gastro.jpg" alt="Profesionálna nerezová kuchyňa" width="1152" height="768" loading="lazy"></div>
+    </section>
+
+    <section class="wrap contact-strip">
+      <div>
+        <h2>Kontakt</h2>
+        <div class="rule"></div>
+        <p>Balik Servis · Makarenkova 73, 080 06 Ľubotice</p>
+        <ul class="contact-lines">
+          <li><a href="tel:+421904668103">0904 668 103</a></li>
+          <li><a href="mailto:balik.jozef@azet.sk">balik.jozef@azet.sk</a></li>
         </ul>
       </div>
-    </section>
-
-    <section class="band" id="domacnosti" aria-labelledby="domacnosti-h">
-      <div class="wrap blue">
-        <div class="head">
-          <div>
-            <p class="eyebrow">Pre domácnosti</p>
-            <h2 id="domacnosti-h" data-split>Klimatizácia a chladenie u vás doma</h2>
-          </div>
-          <div class="reveal">
-            <p class="lead">Kliknite na to, čo riešite. Dohodneme si termín a zariadenie dám do poriadku.</p>
-            <div class="actions">
-              <a class="btn" href="#dopyt">Chcem dopyt<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-              <a class="btn soft" href="tel:+421904668103">Zavolať 0904 668 103</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="offer">
-          <article class="offer-card reveal">
-            <svg class="offer-art" viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-              <rect width="480" height="270" fill="#deedf7"/>
-              <rect x="110" y="56" width="260" height="82" rx="14" fill="#fff" stroke="#c4d3de" stroke-width="3"/>
-              <path d="M110 112h260" stroke="#c4d3de" stroke-width="3"/>
-              <path d="M132 125h216" stroke="#9aa5b0" stroke-width="4" stroke-linecap="round"/>
-              <circle cx="346" cy="84" r="5" fill="#19a5e3"/>
-              <g class="air" fill="none" stroke="#4fb0e6" stroke-width="5" stroke-linecap="round">
-                <path d="M150 160c-12 18 12 28 0 46s12 28 0 46"/>
-                <path d="M210 160c-12 18 12 28 0 46s12 28 0 46"/>
-                <path d="M270 160c-12 18 12 28 0 46s12 28 0 46"/>
-                <path d="M330 160c-12 18 12 28 0 46s12 28 0 46"/>
-              </g>
-            </svg>
-            <div class="offer-body">
-              <p class="eyebrow">Montáž · servis · plnenie</p>
-              <h3>Klimatizácie</h3>
-              <p>Montáž klimatizácií do bytov a domov vrátane následného servisu.</p>
-              <ul class="checks">
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Montáž klimatizácie</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Servis a údržba</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Plnenie klimatizácií</li>
-              </ul>
-              <a class="more" href="#dopyt" data-device="Klimatizácia">Dopyt na klimatizáciu<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-            </div>
-          </article>
-
-          <article class="offer-card reveal">
-            <svg class="offer-art" viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-              <rect width="480" height="270" fill="#deedf7"/>
-              <rect y="236" width="480" height="34" fill="#c8dceb"/>
-              <rect x="150" y="26" width="124" height="210" rx="10" fill="#fff" stroke="#c4d3de" stroke-width="3"/>
-              <path d="M150 104h124" stroke="#c4d3de" stroke-width="3"/>
-              <path d="M172 52v32M172 126v50" stroke="#9aa5b0" stroke-width="6" stroke-linecap="round"/>
-              <rect x="218" y="42" width="40" height="18" rx="4" fill="#0b6fa8"/>
-              <use href="#i-snow" x="300" y="78" width="96" height="96" fill="none" stroke="#4fb0e6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-            <div class="offer-body">
-              <p class="eyebrow">Diagnostika · opravy</p>
-              <h3>Chladničky a mrazničky</h3>
-              <p>Chladnička nechladí, namŕza alebo je hlučná? Nájdem príčinu a opravím ju.</p>
-              <ul class="checks">
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Diagnostika poruchy</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Opravy chladničiek</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Opravy mrazničiek</li>
-              </ul>
-              <a class="more" href="#dopyt" data-device="Chladnička / mraznička" data-need="Oprava">Dopyt na opravu<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="band white" id="prevadzky" aria-labelledby="prevadzky-h">
-      <div class="wrap green">
-        <div class="head">
-          <div>
-            <p class="eyebrow">Pre prevádzky</p>
-            <h2 id="prevadzky-h" data-split>Chladenie a gastro pre vašu prevádzku</h2>
-          </div>
-          <div class="reveal">
-            <p class="lead">Reštaurácie, bary a obchody potrebujú zariadenia, ktoré bežia bez prestojov. Postarám sa o inštaláciu aj opravy.</p>
-            <div class="actions">
-              <a class="btn" href="#dopyt">Chcem dopyt<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-              <a class="btn soft" href="tel:+421904668103">Zavolať 0904 668 103</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="offer">
-          <article class="offer-card reveal">
-            <svg class="offer-art" viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-              <rect width="480" height="270" fill="#e2f0e6"/>
-              <rect x="40" y="190" width="400" height="80" fill="#cfd6dc"/>
-              <rect x="30" y="176" width="420" height="16" rx="3" fill="#f5f7f9"/>
-              <path d="M173 192v78M307 192v78" stroke="#b4bcc5" stroke-width="3"/>
-              <rect x="76" y="132" width="110" height="44" rx="6" fill="#8e98a3"/>
-              <path d="M68 132h126M122 122h18M76 150H62M186 150h14" stroke="#6f7a86" stroke-width="6" stroke-linecap="round"/>
-              <g class="air" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round">
-                <path d="M101 110c-10-14 10-22 0-36s10-22 0-36"/>
-                <path d="M131 110c-10-14 10-22 0-36s10-22 0-36"/>
-                <path d="M161 110c-10-14 10-22 0-36s10-22 0-36"/>
-              </g>
-              <rect x="270" y="66" width="150" height="110" rx="8" fill="#39414a"/>
-              <rect x="282" y="80" width="92" height="82" rx="4" fill="#161b20"/>
-              <path d="M294 142h68M294 122q8.5-10 17 0t17 0 17 0 17 0" fill="none" stroke="#ff9a3d" stroke-width="4" stroke-linecap="round"/>
-              <circle cx="397" cy="96" r="8" fill="#aeb6bf"/>
-              <circle cx="397" cy="122" r="8" fill="#aeb6bf"/>
-              <circle cx="397" cy="148" r="4" fill="#57d37a"/>
-            </svg>
-            <div class="offer-body">
-              <p class="eyebrow">Inštalácia · opravy</p>
-              <h3>Gastro zariadenia</h3>
-              <p>Inštalácia a opravy gastro zariadení, aby vaša kuchyňa či prevádzka fungovala bez prestojov.</p>
-              <ul class="checks">
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Inštalácia zariadení</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Opravy a servis</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Reštaurácie, bary, obchody</li>
-              </ul>
-              <a class="more" href="#dopyt" data-device="Gastro zariadenie">Dopyt na gastro zariadenie<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-            </div>
-          </article>
-
-          <article class="offer-card reveal">
-            <svg class="offer-art" viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-              <rect width="480" height="270" fill="#e2f0e6"/>
-              <rect y="236" width="480" height="34" fill="#cfe2d5"/>
-              <path d="M84 156V84q0-14 14-14h284q14 0 14 14v72z" fill="#cfeaf8" stroke="#8fb6cc" stroke-width="3"/>
-              <path d="M84 114h312" stroke="#8fb6cc" stroke-width="3"/>
-              <g>
-                <circle cx="120" cy="100" r="10" fill="#e2574c"/><circle cx="150" cy="100" r="10" fill="#f2b33d"/><circle cx="180" cy="100" r="10" fill="#3fae5a"/>
-                <rect x="220" y="90" width="44" height="20" rx="4" fill="#f2b33d"/><rect x="276" y="90" width="44" height="20" rx="4" fill="#e9967a"/><rect x="332" y="90" width="44" height="20" rx="4" fill="#e2574c"/>
-                <rect x="104" y="130" width="60" height="22" rx="4" fill="#e9967a"/><rect x="176" y="130" width="60" height="22" rx="4" fill="#fff"/><rect x="248" y="130" width="60" height="22" rx="4" fill="#f2b33d"/><rect x="320" y="130" width="56" height="22" rx="4" fill="#3fae5a"/>
-              </g>
-              <rect x="74" y="156" width="332" height="80" rx="4" fill="#39414a"/>
-              <rect x="96" y="176" width="60" height="28" rx="4" fill="#14181d"/>
-              <text x="126" y="196" text-anchor="middle" font-size="16" font-weight="600" fill="#57d37a">+2°</text>
-              <path d="M186 214h196M186 198h196M186 182h196" stroke="#59636e" stroke-width="4" stroke-linecap="round"/>
-            </svg>
-            <div class="offer-body">
-              <p class="eyebrow">Inštalácia · opravy · servis</p>
-              <h3>Chladenie</h3>
-              <p>Inštalácia a opravy chladiarenských zariadení pre obchody, sklady a gastro prevádzky.</p>
-              <ul class="checks">
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Chladiace a mraziace zariadenia</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Inštalácia a uvedenie do prevádzky</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Opravy a servis</li>
-              </ul>
-              <a class="more" href="#dopyt" data-device="Chladiarenské zariadenie">Dopyt na chladenie<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="band" id="postup" aria-labelledby="postup-h">
-      <div class="wrap blue">
-        <div class="head">
-          <div>
-            <p class="eyebrow">Od telefonátu po opravu</p>
-            <h2 id="postup-h" data-split>Ako to prebieha</h2>
-          </div>
-          <p class="lead reveal">Štyri kroky, pri ktorých vždy viete, čo nasleduje.</p>
-        </div>
-        <ol class="steps">
-          <li class="reveal"><span class="num">1</span><h3>Zavoláte alebo napíšete</h3><p>Popíšete, o aké zariadenie ide a čo sa s ním deje.</p></li>
-          <li class="reveal"><span class="num">2</span><h3>Dohodneme termín</h3><p>Nájdeme čas, ktorý vyhovuje vám aj vašej prevádzke.</p></li>
-          <li class="reveal"><span class="num">3</span><h3>Diagnostika a riešenie</h3><p>Zistím príčinu, navrhnem postup a vykonám opravu či montáž.</p></li>
-          <li class="reveal"><span class="num">4</span><h3>Hotovo</h3><p>Zariadenie odovzdám funkčné a poradím, ako sa oň starať.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="band white" id="kontakt" aria-labelledby="kontakt-h">
-      <div class="wrap green split">
-        <div>
-          <p class="eyebrow">Kde ma nájdete</p>
-          <h2 id="kontakt-h" data-split>Sídlo v Ľuboticiach, servis v Prešove a okolí</h2>
-          <p class="lead reveal">Najrýchlejšie ma zastihnete telefonicky. Termín si dohodneme podľa toho, čo potrebujete.</p>
-          <ul class="checks reveal">
-            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Makarenkova 73, 080 06 Ľubotice</li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Prešov a blízke okolie</li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>Termín po telefonickej dohode</li>
-          </ul>
-          <a class="callout reveal" href="tel:+421904668103">
-            <span class="round"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
-            <span><small>Servis a dopyty</small><strong>0904 668 103</strong></span>
-          </a>
-        </div>
-        <figure class="map reveal">
-          <iframe
-            title="Mapa – Makarenkova 73, Ľubotice"
-            src="https://www.google.com/maps?q=Makarenkova%2073%2C%20080%2006%20%C4%BDubotice&amp;output=embed"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-            allowfullscreen></iframe>
-        </figure>
-      </div>
-    </section>
-
-    <section class="band" id="dopyt" aria-labelledby="dopyt-h">
-      <div class="wrap blue">
-        <div class="head">
-          <div>
-            <p class="eyebrow">Rýchly kontakt</p>
-            <h2 id="dopyt-h" data-split>Nezáväzný dopyt</h2>
-          </div>
-          <p class="lead reveal">Stačia tri údaje. Ozvem sa vám a dohodneme termín.</p>
-        </div>
-
-        <div class="inquiry">
-          <form class="wizard reveal" id="wizard" action="mailto:balik.jozef@azet.sk" method="post" enctype="text/plain" novalidate>
-            <div class="wizard-progress" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
-
-            <fieldset class="wizard-step is-active">
-              <legend><small>1 z 3</small>Čo riešite?</legend>
-              <div class="options">
-                <label class="option"><input type="radio" name="Zariadenie" value="Klimatizácia"><span>Klimatizácia</span></label>
-                <label class="option"><input type="radio" name="Zariadenie" value="Chladnička / mraznička"><span>Chladnička / mraznička</span></label>
-                <label class="option"><input type="radio" name="Zariadenie" value="Chladiarenské zariadenie"><span>Chladiarenské zariadenie</span></label>
-                <label class="option"><input type="radio" name="Zariadenie" value="Gastro zariadenie"><span>Gastro zariadenie</span></label>
-              </div>
-            </fieldset>
-
-            <fieldset class="wizard-step">
-              <legend><small>2 z 3</small>Čo potrebujete?</legend>
-              <div class="options">
-                <label class="option"><input type="radio" name="Potrebujem" value="Montáž / inštalácia"><span>Montáž / inštalácia</span></label>
-                <label class="option"><input type="radio" name="Potrebujem" value="Oprava"><span>Oprava</span></label>
-                <label class="option"><input type="radio" name="Potrebujem" value="Servis / údržba"><span>Servis / údržba</span></label>
-              </div>
-            </fieldset>
-
-            <fieldset class="wizard-step">
-              <legend><small>3 z 3</small>Kam sa mám ozvať?</legend>
-              <p class="wizard-summary" aria-live="polite"></p>
-              <div class="fields">
-                <label>Meno<input type="text" name="Meno" autocomplete="name" maxlength="80" required></label>
-                <label>Telefón<input type="tel" name="Telefón" autocomplete="tel" maxlength="30" required></label>
-                <label>Obec<input type="text" name="Obec" autocomplete="address-level2" maxlength="80"></label>
-                <label class="wide">Poznámka<textarea name="Poznámka" rows="3" maxlength="600"></textarea></label>
-              </div>
-              <button class="btn" type="submit">Pripraviť e-mail s dopytom<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-              <p class="wizard-hint">Otvorí sa váš e-mailový program s vyplnenou správou – stačí ju odoslať. Údaje sa nikam inam neposielajú.</p>
-            </fieldset>
-
-            <div class="wizard-done" hidden>
-              <p class="wizard-done-title">E-mail je pripravený</p>
-              <p>Správu nájdete vo svojom e-mailovom programe, stačí ju odoslať. Ak sa program neotvoril, zavolajte na <a href="tel:+421904668103">0904 668 103</a>.</p>
-            </div>
-
-            <button class="wizard-back" type="button" hidden>← Späť</button>
-          </form>
-
-          <aside class="reach reveal">
-            <p class="reach-title">Radšej priamo?</p>
-            <a class="callout" href="tel:+421904668103">
-              <span class="round"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
-              <span><small>Telefón</small><strong>0904 668 103</strong></span>
-            </a>
-            <a class="callout" href="mailto:balik.jozef@azet.sk">
-              <span class="round"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
-              <span><small>E-mail</small><strong>balik.jozef@azet.sk</strong></span>
-            </a>
-            <a class="callout" href="https://www.google.com/maps/search/?api=1&amp;query=Makarenkova%2073%2C%20080%2006%20%C4%BDubotice" target="_blank" rel="noopener noreferrer">
-              <span class="round"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
-              <span><small>Adresa</small><strong>Makarenkova 73, 080 06 Ľubotice</strong></span>
-            </a>
-            <div class="callout">
-              <span class="round"><svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg></span>
-              <span><small>Fakturačné údaje</small><strong>Jozef Balik – Servis chladiacich a gastro zariadení</strong><em>IČO 44697899</em></span>
-            </div>
-          </aside>
-        </div>
-      </div>
+      <a class="btn" href="kontakt.html">Kontaktovať servis <span class="arrow" aria-hidden="true">→</span></a>
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="footer">
     <div class="wrap">
-      <div class="footer-top">
-        <div>
-          <a class="logo" href="#top" aria-label="Balik Servis – úvod">
-            <span class="logo-mark"><svg class="icon" aria-hidden="true"><use href="#i-snow"/></svg></span>
-            <span class="logo-text">balik<b>servis</b></span>
-          </a>
-          <p>Montáž a servis klimatizácií, opravy chladničiek a mrazničiek, inštalácia a opravy chladiarenských a gastro zariadení. Prešov a okolie.</p>
-        </div>
-        <a class="footer-big" href="mailto:balik.jozef@azet.sk"><small>Dopyty e-mailom</small>balik.jozef@azet.sk</a>
-        <a class="footer-big" href="tel:+421904668103"><small>Servis a dopyty</small>0904 668 103</a>
-      </div>
-
-      <div class="footer-cols">
-        <div>
-          <h2>Ľubotice</h2>
-          <p>Sídlo<br>Makarenkova 73, 080 06 Ľubotice</p>
-          <a class="underline" href="https://www.google.com/maps/search/?api=1&amp;query=Makarenkova%2073%2C%20080%2006%20%C4%BDubotice" target="_blank" rel="noopener noreferrer">Na mape</a>
-        </div>
-        <div>
-          <h2>Pre domácnosti</h2>
-          <ul>
-            <li><a href="#domacnosti">Klimatizácie</a></li>
-            <li><a href="#domacnosti">Chladničky a mrazničky</a></li>
-          </ul>
-        </div>
-        <div>
-          <h2>Pre prevádzky</h2>
-          <ul>
-            <li><a href="#prevadzky">Gastro zariadenia</a></li>
-            <li><a href="#prevadzky">Chladenie</a></li>
-          </ul>
-        </div>
-        <div>
-          <h2>Balik Servis</h2>
-          <ul>
-            <li><a href="#o-mne">O mne</a></li>
-            <li><a href="#postup">Postup</a></li>
-            <li><a href="#kontakt">Kontakt</a></li>
-            <li><a class="hl" href="#dopyt">Dopyt</a></li>
-          </ul>
-        </div>
-      </div>
-
-      <p class="legal">© <span id="year">2026</span> Jozef Balik – Servis chladiacich a gastro zariadení · IČO 44697899</p>
+      <span>© <span id="year">2026</span> Balik Servis · Jozef Balik – Servis chladiacich a gastro zariadení · IČO 44697899</span>
+      <span><a href="tel:+421904668103">0904 668 103</a> · <a href="mailto:balik.jozef@azet.sk">balik.jozef@azet.sk</a></span>
     </div>
   </footer>
 
-  <script src="assets/js/site.js" defer></script>
+  <script src="script.js" defer></script>
 </body>
 </html>
